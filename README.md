@@ -61,9 +61,12 @@ Two separate dashboards — one for each year period:
 | Property | Detail |
 |---|---|
 | Source | Online Retail II (UCI Machine Learning Repository) |
+| Full Dataset | [Download on Kaggle](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci) |
 | Period | December 2009 – December 2011 |
 | Split | Year 2009-2010 sheet / Year 2010-2011 sheet |
 | Columns | Invoice, StockCode, Description, Quantity, InvoiceDate, Price, Customer ID, Country |
+
+> The full dataset is 168MB and not included in this repo. A sample of 500 rows is provided in `data/sample_online_retail.csv` for reference. Download the full dataset from the Kaggle link above before opening the Tableau workbook.
 
 ---
 
@@ -82,7 +85,8 @@ Two separate dashboards — one for each year period:
 ecommerce-dashboard/
 │
 ├── data/
-│   └── online_retail_II.xlsx         # Source dataset (Excel, 2 sheets)
+│   └── sample_online_retail.csv      # Sample 500 rows for reference
+│                                     # Full dataset (168MB): https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci
 │
 ├── dashboard/
 │   └── online_retail_DB_2009-2011.twb   # Tableau workbook
@@ -94,9 +98,9 @@ ecommerce-dashboard/
 
 ## How to Open
 
-1. Download `online_retail_II.xlsx` and place it on your desktop (or update the data source path in Tableau)
+1. Download the full dataset from [Kaggle](https://www.kaggle.com/datasets/mashlyn/online-retail-ii-uci) and save it as `online_retail_II.xlsx`
 2. Open `online_retail_DB_2009-2011.twb` in Tableau Desktop
-3. If prompted, reconnect the data source to the Excel file
+3. If prompted, reconnect the data source and point it to your downloaded Excel file
 
 ---
 
@@ -115,4 +119,3 @@ ecommerce-dashboard/
 **Vadla Datta Sai**
 Aspiring Data Analyst | Hyderabad, India
 [LinkedIn](https://www.linkedin.com/in/datta-sai22)
-
